@@ -1,0 +1,24 @@
+{
+  "name": "deploytrack",
+  "version": "1.0.0",
+  "description": "Environment-based deployment",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devworkerpro1/deployTrack.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/devworkerpro1/deployTrack/issues"
+  },
+  "homepage": "https://github.com/devworkerpro1/deployTrack#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

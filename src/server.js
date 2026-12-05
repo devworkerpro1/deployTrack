@@ -26,7 +26,7 @@ app.get("/health", (req, res) => {
 app.get("/deployment", (req, res) => {
   res.json({
     environemt: ENVIRONMENT,
-    deployment: "successful"
+    deployment: "successful",
     version: "1.0.0"
   });
 });

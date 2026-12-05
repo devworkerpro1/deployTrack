@@ -85,16 +85,19 @@ jobs:
 
     steps:
       - name: Validate production configuration
+        env: 
+          APP_ENV: ${{ vars.APP_ENV }}
         run: |
-          test "$APP_ENV" = "production"
-          echo "Production configuration validated"
+          if [ "$APP_ENV" != "production" ]; then
+            echo "Invalid production configuration: APP_ENV = $APP_ENV"
+            exit 1
+          fi
+          echo "Production configuration is valid"
 
       - name: Record production deployment
         run: |
-          echo "Production deployment successful."
+          echo "Production deployment successful"
           echo "Environment: $APP_ENV"
-        env:
-          APP_ENV: ${{ vars.APP_ENV }}
           
 
           
